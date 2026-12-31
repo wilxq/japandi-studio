@@ -157,7 +157,7 @@ for(let a of items){
 root=scene
 const lamps=group()
 for(let [x,z] of lights){
- if(x===3455||x===5360){
+ if(x===3575||x===5360){
  cyl(x,2370,z,5,660,black);ball(x,1850,z,245,210,245,glow)
  for(let j=-9;j<=9;j++)cyl(x,1850+j*20,z,246*Math.sqrt(1-(j/10.5)**2),3,stone)
  }else spots.push(cyl(x,2670,z,70,50,glow))
@@ -188,7 +188,7 @@ function view(i){
  controls.target.set(W/2,i===1?0:800,D/2)
  iso.position.copy(controls.target).add(i===1?new T.Vector3(0,10000,1):new T.Vector3(-4200,8300,9800))
  iso.zoom=1;controls.update()
- eye.position.set(2720,1580,1770);eye.rotation.order='YXZ';eye.lookAt(5850,1030,1370)
+ eye.position.set(2720,1580,1340);eye.rotation.order='YXZ';eye.lookAt(5850,1030,1370)
  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
  document.querySelector('#walk').hidden=i!==2
  document.querySelector('#hint').textContent=i===2?'Тяните для обзора · WASD или стрелки для движения':'Тяните для вращения · Колесо для масштаба · Правая кнопка для сдвига'
