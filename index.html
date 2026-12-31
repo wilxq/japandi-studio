@@ -1,0 +1,33 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japandi Studio — 28 м² | Kanso</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/"}}</script></head>
+<body><header id="home">
+<div class="bar"><a class="brand" href="#home"><svg width="40" height="42" viewBox="0 0 40 42" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M2 39V20a18 18 0 0 1 36 0v19H2M8 39V20a12 12 0 0 1 24 0v19M14 39V20a6 6 0 0 1 12 0v19M20 20v19"/></svg>KANSO</a>
+<nav><a href="#gallery">Галерея</a><a href="#about">Концепция</a><a href="#model">3D-модель</a><a href="#plans">Планировка</a><a href="#materials">Материалы</a></nav>
+<a class="download" href="plans.zip" download>Скачать планы <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 1v11m-5-5 5 5 5-5M2 12v4h14v-4"/></svg></a>
+<button id="menu" aria-label="Меню" aria-expanded="false">☰</button></div>
+<div class="intro"><small>Дизайн-проект <i></i> № 01</small>
+<h1>Japandi<br>Studio</h1>
+<div class="meta">28 м² <b></b> Студия <b></b> 2,7 м</div>
+<a class="cta" href="#model"><svg width="22" height="23" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M11 1 21 6.5V17L11 22 1 17V6.5ZM1 6.5l10 5 10-5M11 11.5V22"/></svg>Смотреть в 3D <span>↗</span></a></div>
+<div class="bottom"><a href="#about">↓　Листайте вниз</a><span>Демо-проект　 /　 Образ концепции</span></div></header>
+<main><section id="about"><div><small>01　/　Концепция</small><h2>Свет и дерево</h2></div>
+<div><p>У окна мы поставили низкий диван. Свет проходит между дубовыми рейками к кровати, а с дивана за ними почти не видно подушек и постельного белья.</p>
+<p>Шкаф в прихожей и кухня занимают глухие стены. В центре осталось место для круглого стола на двоих и свободного прохода к окну.</p>
+<aside>Вымышленная демонстрационная планировка. ИИ-визуализации передают цвета и фактуры. Детали отделки могут отличаться от модели. Точные пропорции смотрите в модели и на планах.</aside></div></section>
+<section id="model"><small>02　/　Пространство</small><h2>Интерактивная модель</h2>
+<div id="stage"><div class="tools"><button data-mode>Изометрия</button><button data-mode>Сверху</button><button data-mode>От первого лица</button></div>
+<canvas tabindex="0" aria-label="Трёхмерная квартира"></canvas>
+<div id="walk" hidden><button data-step="KeyA">←</button><button data-step="KeyW">↑</button><button data-step="KeyS">↓</button><button data-step="KeyD">→</button></div>
+<div class="actions"><button id="walls">Скрыть стены</button><button id="reset" aria-label="Сбросить вид">↺</button><button id="full" aria-label="На весь экран">⛶</button></div></div><aside id="hint"></aside></section>
+<section id="plans"><small>03　/　Документация</small><h2>Планировка</h2>
+<div id="tabs"></div><div class="drawing"><div><div id="sheet"></div><aside id="key"></aside><a class="maplink" href="#gallery">Ракурсы на плане ↗</a>　<a id="save" download>Скачать SVG ↓</a></div>
+<div><h3>Экспликация</h3><div id="areas"></div><aside>Высота потолков 2,7 м. Площадь порога санузла 0,08 м² учтена в прихожей.</aside></div></div>
+<p class="notice">Все технические схемы концептуальные. Перед ремонтом специалист должен проверить размеры, инженерные решения и расположение электроточек.</p></section>
+<section id="materials"><small>04　/　Отделка</small><h2>Палитра материалов</h2><div id="palette"></div></section>
+<section id="gallery"><small>05　/　Визуализации</small><h2>Квартира в деталях</h2><div id="tour"></div><aside>Выберите зону на плане или откройте любой кадр. Стрелки переключают ракурсы.</aside><a class="pdf" href="Japandi-Studio.pdf" download>Скачать презентацию PDF ↓</a></section>
+</main><footer>KANSO　 /　 Japandi Studio　 28 м² <a href="#home">Наверх ↑</a></footer>
+<script type="module" src="gallery.mjs"></script><script type="module" src="ui.mjs"></script></body></html>
+
